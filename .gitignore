@@ -1,0 +1,6 @@
+# Scraped profile data and images: personal data and third-party content, do not commit
+output/
+
+# Python
+__pycache__/
+*.pyc
